@@ -7,7 +7,7 @@ int main ()
         node* next;
     };
     int n;
-    cout<<"Enter size of array : ";
+    cout<<"Enter size of linked list : ";
     cin>>n;
 
     node* head=nullptr;
